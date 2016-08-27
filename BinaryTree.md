@@ -1,4 +1,4 @@
-To better understand how recursion works in finding sum of leaf nodes and the node itself in a Binary Tree, below tree and return statements can be helpful.
+To better understand how recursion works in finding sum of leaf nodes in a Binary Tree, below tree and return statements can be helpful.
 **Tree Structure:**  
 
                                  10  
