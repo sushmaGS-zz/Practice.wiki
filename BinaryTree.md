@@ -3,7 +3,7 @@ To better understand how recursion works in finding sum of leaf nodes and the no
 
                                  10  
                               /      \
-         ``                    8         14
+                            8         14
                            /   \       /  \
                           5     9     12    15
                         /   \        /  \     \
